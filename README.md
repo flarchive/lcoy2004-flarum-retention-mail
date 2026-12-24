@@ -2,17 +2,13 @@
 
 > **Read-only archive of released versions of lcoy/retention-mail.** Not for installation: use [Packagist](https://packagist.org/packages/lcoy/retention-mail) or the [upstream repository](https://github.com/Lcoy2004/Flarum-retention-mail).
 
-**5** versions archived · Latest: [`v1.0.4`](https://github.com/flarchive/lcoy2004-flarum-retention-mail/tree/archive/v1.0.4) · License: `MIT` · Flarum: `^2.1`
+**0** versions archived · Latest: [`v1.0.5`](https://github.com/flarchive/lcoy2004-flarum-retention-mail/tree/archive/v1.0.5) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `v1.0.0` | 2026-12-20 | `^2.0` | [Browse](https://github.com/flarchive/lcoy2004-flarum-retention-mail/tree/archive/v1.0.0) |
-| `v1.0.1` | 2026-12-21 | `^2.1` | [Browse](https://github.com/flarchive/lcoy2004-flarum-retention-mail/tree/archive/v1.0.1) |
-| `v1.0.2` | 2026-12-21 | `^2.1` | [Browse](https://github.com/flarchive/lcoy2004-flarum-retention-mail/tree/archive/v1.0.2) |
-| `v1.0.3` | 2026-12-21 | `^2.1` | [Browse](https://github.com/flarchive/lcoy2004-flarum-retention-mail/tree/archive/v1.0.3) |
-| `v1.0.4` | 2026-12-24 | `^2.1` | [Browse](https://github.com/flarchive/lcoy2004-flarum-retention-mail/tree/archive/v1.0.4) |
+| — | — | — | — |
 
 Catalog entry: [packages/lcoy2004-flarum-retention-mail.json](https://github.com/flarchive/archive-index/blob/main/packages/lcoy2004-flarum-retention-mail.json)
 
